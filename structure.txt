@@ -1,0 +1,22 @@
+PhishGuard/
+│
+├── app.py                          # Main Streamlit dashboard
+├── custom_components.py            # Reusable UI components and styling
+├── flask_api.py                    # Flask backend API for stats, quiz, and feedback
+├── phishing_data_preparation.py     # Data preparation and dataset augmentation script
+├── phishing_model_training.py      # Model training script
+├── dataset.csv                     # Original labeled training dataset
+├── dataset_enhanced.csv            # Augmented training dataset
+├── phishing_model.pkl              # Trained phishing detection model
+├── tfidf_vectorizer.pkl            # Saved TF-IDF vectorizer
+├── processed_data.pkl               # Saved train/test splits after vectorization
+├── requirements.txt                # Python dependencies
+├── README.md                       # Complete project documentation
+├── structure.txt                   # Project structure reference
+├── demo.html                       # HTML demo/reference UI
+├── demo_app.py                     # Demo Streamlit app
+├── education.html                  # Awareness content reference
+├── feedback.html                   # Feedback page reference
+├── logo.png                        # Project logo/image asset
+├── PhishGuard.pptx                 # College presentation file
+├── PhishGuardv1.zip                # Project archive
